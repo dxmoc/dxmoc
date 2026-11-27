@@ -72,7 +72,7 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
-[brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-11-25</sub>
+[brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-11-26</sub>
 
 [mujo-org/mujo-docs#6](https://github.com/mujo-org/mujo-docs/issues/6) issue: mujo-chat: Android APK baseline build <sub>2026-11-17</sub>
 
