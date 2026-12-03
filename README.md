@@ -57,11 +57,11 @@ does not.
 **Releases**
 
 <!-- releases:start -->
-[aniworld-cli v0.2.7](https://github.com/dxmoc/aniworld-cli/releases/tag/v0.2.7) <sub>2026-11-19</sub>
+[ventoy-iso-updater v1.1.5](https://github.com/dxmoc/ventoy-iso-updater/releases/tag/v1.1.5) <sub>2026-12-02</sub>
 
-[ventoy-iso-updater v1.1.2](https://github.com/dxmoc/ventoy-iso-updater/releases/tag/v1.1.2) <sub>2026-11-15</sub>
+[aniworld-cli v0.3.7](https://github.com/dxmoc/aniworld-cli/releases/tag/v0.3.7) <sub>2026-12-02</sub>
 
-[sc-outfitter v1.3.2](https://github.com/dxmoc/sc-outfitter/releases/tag/v1.3.2) <sub>2026-11-15</sub>
+[sc-outfitter v1.3.4](https://github.com/dxmoc/sc-outfitter/releases/tag/v1.3.4) <sub>2026-12-02</sub>
 
 [jellyfin-liquidfin-theme v0.2.6](https://github.com/dxmoc/jellyfin-liquidfin-theme/releases/tag/v0.2.6) <sub>2026-11-15</sub>
 <!-- releases:end -->
@@ -72,6 +72,8 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
+[phoenixthrush/AniWorld-Downloader#398](https://github.com/phoenixthrush/AniWorld-Downloader/issues/398) issue: AniWorld integration broken due to upstream website changes <sub>2026-12-02</sub>
+
 [brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-11-30</sub>
 
 [anthropics/claude-code#110219](https://github.com/anthropics/claude-code/issues/110219) issue: Render plugin UI (bands, status line) in Remote Control sessions on claude.ai/code and the mobile app <sub>2026-11-29</sub>
@@ -79,8 +81,6 @@ does not.
 [mujo-org/mujo-docs#6](https://github.com/mujo-org/mujo-docs/issues/6) issue: mujo-chat: Android APK baseline build <sub>2026-11-17</sub>
 
 [mujo-org/mujo-docs#14](https://github.com/mujo-org/mujo-docs/issues/14) issue: Ramp-up: land one small fix in each repo <sub>2026-11-17</sub>
-
-[mujo-org/mujo-mq#3](https://github.com/mujo-org/mujo-mq/pull/3) PR: tests: wait for XFTP file deletion instead of a fixed delay <sub>2026-11-17</sub>
 <!-- elsewhere:end -->
 
 </td>
