@@ -72,7 +72,7 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
-[phoenixthrush/AniWorld-Downloader#398](https://github.com/phoenixthrush/AniWorld-Downloader/issues/398) issue: AniWorld integration broken due to upstream website changes <sub>2026-12-02</sub>
+[phoenixthrush/AniWorld-Downloader#398](https://github.com/phoenixthrush/AniWorld-Downloader/issues/398) issue: AniWorld integration broken due to upstream website changes <sub>2026-12-03</sub>
 
 [brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-11-30</sub>
 
