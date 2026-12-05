@@ -57,9 +57,9 @@ does not.
 **Releases**
 
 <!-- releases:start -->
-[ventoy-iso-updater v1.1.5](https://github.com/dxmoc/ventoy-iso-updater/releases/tag/v1.1.5) <sub>2026-12-02</sub>
+[aniworld-cli v0.3.8](https://github.com/dxmoc/aniworld-cli/releases/tag/v0.3.8) <sub>2026-12-04</sub>
 
-[aniworld-cli v0.3.7](https://github.com/dxmoc/aniworld-cli/releases/tag/v0.3.7) <sub>2026-12-02</sub>
+[ventoy-iso-updater v1.1.5](https://github.com/dxmoc/ventoy-iso-updater/releases/tag/v1.1.5) <sub>2026-12-02</sub>
 
 [sc-outfitter v1.3.4](https://github.com/dxmoc/sc-outfitter/releases/tag/v1.3.4) <sub>2026-12-02</sub>
 
