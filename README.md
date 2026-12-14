@@ -72,15 +72,15 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
+[anthropics/claude-code#110219](https://github.com/anthropics/claude-code/issues/110219) issue: Render plugin UI (bands, status line) in Remote Control sessions on claude.ai/code and the mobile app <sub>2026-12-14</sub>
+
+[FilenCloudDienste/filen-ts#187](https://github.com/FilenCloudDienste/filen-ts/issues/187) issue: "Biometrics are not available on this device" on cold start, Face ID works after resume <sub>2026-12-14</sub>
+
 [mujo-org/mujo-infra#1](https://github.com/mujo-org/mujo-infra/pull/1) PR: First relay relay-ams1: SMP + XFTP from mujo-mq on NixOS <sub>2026-12-09</sub>
 
 [phoenixthrush/AniWorld-Downloader#398](https://github.com/phoenixthrush/AniWorld-Downloader/issues/398) issue: AniWorld integration broken due to upstream website changes <sub>2026-12-07</sub>
 
 [brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-11-30</sub>
-
-[anthropics/claude-code#110219](https://github.com/anthropics/claude-code/issues/110219) issue: Render plugin UI (bands, status line) in Remote Control sessions on claude.ai/code and the mobile app <sub>2026-11-29</sub>
-
-[mujo-org/mujo-docs#6](https://github.com/mujo-org/mujo-docs/issues/6) issue: mujo-chat: Android APK baseline build <sub>2026-11-17</sub>
 <!-- elsewhere:end -->
 
 </td>
