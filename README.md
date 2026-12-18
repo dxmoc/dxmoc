@@ -72,9 +72,9 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
-[brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-12-16</sub>
+[anmolkapil/plexo#216](https://github.com/anmolkapil/plexo/issues/216) issue: Support for FPT/SFTP <sub>2026-12-18</sub>
 
-[anmolkapil/plexo#216](https://github.com/anmolkapil/plexo/issues/216) issue: Support for FPT/SFTP <sub>2026-12-15</sub>
+[brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-12-17</sub>
 
 [anthropics/claude-code#110219](https://github.com/anthropics/claude-code/issues/110219) issue: Render plugin UI (bands, status line) in Remote Control sessions on claude.ai/code and the mobile app <sub>2026-12-14</sub>
 
