@@ -72,6 +72,8 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
+[anthropics/claude-code#18435](https://github.com/anthropics/claude-code/issues/18435) issue: (FEATURE) Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles. <sub>2026-12-22</sub>
+
 [anmolkapil/plexo#216](https://github.com/anmolkapil/plexo/issues/216) issue: Support for FPT/SFTP <sub>2026-12-18</sub>
 
 [brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-12-17</sub>
@@ -79,8 +81,6 @@ does not.
 [anthropics/claude-code#110219](https://github.com/anthropics/claude-code/issues/110219) issue: Render plugin UI (bands, status line) in Remote Control sessions on claude.ai/code and the mobile app <sub>2026-12-14</sub>
 
 [FilenCloudDienste/filen-ts#187](https://github.com/FilenCloudDienste/filen-ts/issues/187) issue: "Biometrics are not available on this device" on cold start, Face ID works after resume <sub>2026-12-14</sub>
-
-[mujo-org/mujo-infra#1](https://github.com/mujo-org/mujo-infra/pull/1) PR: First relay relay-ams1: SMP + XFTP from mujo-mq on NixOS <sub>2026-12-09</sub>
 <!-- elsewhere:end -->
 
 </td>
