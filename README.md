@@ -72,9 +72,9 @@ does not.
 **Elsewhere on GitHub**
 
 <!-- elsewhere:start -->
-[anthropics/claude-code#18435](https://github.com/anthropics/claude-code/issues/18435) issue: (FEATURE) Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles. <sub>2026-12-22</sub>
+[anthropics/claude-code#18435](https://github.com/anthropics/claude-code/issues/18435) issue: (FEATURE) Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between profiles. <sub>2026-12-24</sub>
 
-[anmolkapil/plexo#216](https://github.com/anmolkapil/plexo/issues/216) issue: Support for FPT/SFTP <sub>2026-12-18</sub>
+[anmolkapil/plexo#216](https://github.com/anmolkapil/plexo/issues/216) issue: Support for FPT/SFTP <sub>2026-12-23</sub>
 
 [brave/brave-browser#62180](https://github.com/brave/brave-browser/issues/62180) issue: (iOS) Page rests about 60 px scrolled down after pull-to-refresh <sub>2026-12-17</sub>
 
